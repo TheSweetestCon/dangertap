@@ -2,8 +2,6 @@
 
 Aplicativo mobile de botão de pânico desenvolvido com **React Native e TypeScript**. A proposta é permitir que uma pessoa acione um alerta de emergência e compartilhe sua localização com contatos previamente definidos.
 
-> **Nota sobre este README:** este documento foi reconstruído a partir do histórico de desenvolvimento. Não tenho acesso ao `package.json` original, então não consigo confirmar as versões nem garantir que a lista abaixo contenha absolutamente todas as dependências instaladas no projeto.
-
 ## Objetivo
 
 O DangerTap busca facilitar o pedido de ajuda em situações de emergência. Ao acionar o botão de pânico, o aplicativo pode obter a localização do usuário e encaminhar alertas aos contatos de emergência cadastrados.
